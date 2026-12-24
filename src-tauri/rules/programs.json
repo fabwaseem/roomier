@@ -1,0 +1,401 @@
+{
+  "note": "Data folders that programs are known to use. 'installed' joins an entry to the name in Windows' own list of programs. home, local, roaming, locallow, programdata and drive stand for the usual places.",
+  "programs": [
+    {
+      "name": "Docker Desktop",
+      "installed": [
+        "docker desktop"
+      ],
+      "paths": [
+        "local/Docker",
+        "roaming/Docker",
+        "roaming/Docker Desktop",
+        "home/.docker"
+      ]
+    },
+    {
+      "name": "Visual Studio Code",
+      "installed": [
+        "microsoft visual studio code",
+        "visual studio code"
+      ],
+      "paths": [
+        "roaming/Code",
+        "home/.vscode"
+      ]
+    },
+    {
+      "name": "Cursor",
+      "installed": [
+        "cursor"
+      ],
+      "paths": [
+        "roaming/Cursor",
+        "home/.cursor"
+      ]
+    },
+    {
+      "name": "Google Chrome",
+      "installed": [
+        "google chrome"
+      ],
+      "paths": [
+        "local/Google/Chrome"
+      ]
+    },
+    {
+      "name": "Microsoft Edge",
+      "installed": [
+        "microsoft edge"
+      ],
+      "paths": [
+        "local/Microsoft/Edge"
+      ]
+    },
+    {
+      "name": "Brave",
+      "installed": [
+        "brave"
+      ],
+      "paths": [
+        "local/BraveSoftware"
+      ]
+    },
+    {
+      "name": "Firefox",
+      "installed": [
+        "mozilla firefox"
+      ],
+      "paths": [
+        "local/Mozilla/Firefox",
+        "roaming/Mozilla/Firefox"
+      ]
+    },
+    {
+      "name": "Discord",
+      "installed": [
+        "discord"
+      ],
+      "paths": [
+        "local/Discord",
+        "roaming/discord"
+      ]
+    },
+    {
+      "name": "Slack",
+      "installed": [
+        "slack"
+      ],
+      "paths": [
+        "local/slack",
+        "roaming/Slack"
+      ]
+    },
+    {
+      "name": "Spotify",
+      "installed": [
+        "spotify"
+      ],
+      "paths": [
+        "local/Spotify",
+        "roaming/Spotify"
+      ]
+    },
+    {
+      "name": "Zoom",
+      "installed": [
+        "zoom workplace",
+        "zoom"
+      ],
+      "paths": [
+        "roaming/Zoom"
+      ]
+    },
+    {
+      "name": "Telegram Desktop",
+      "installed": [
+        "telegram desktop"
+      ],
+      "paths": [
+        "roaming/Telegram Desktop"
+      ]
+    },
+    {
+      "name": "Steam",
+      "installed": [
+        "steam"
+      ],
+      "paths": [
+        "local/Steam"
+      ]
+    },
+    {
+      "name": "Epic Games Launcher",
+      "installed": [
+        "epic games launcher"
+      ],
+      "paths": [
+        "local/EpicGamesLauncher"
+      ]
+    },
+    {
+      "name": "Battle.net",
+      "installed": [
+        "battle.net"
+      ],
+      "paths": [
+        "local/Battle.net",
+        "roaming/Battle.net"
+      ]
+    },
+    {
+      "name": "Ollama",
+      "installed": [
+        "ollama"
+      ],
+      "paths": [
+        "home/.ollama",
+        "local/Ollama"
+      ]
+    },
+    {
+      "name": "LM Studio",
+      "installed": [
+        "lm studio"
+      ],
+      "paths": [
+        "home/.lmstudio",
+        "roaming/LM Studio"
+      ]
+    },
+    {
+      "name": "Hugging Face cache",
+      "installed": [],
+      "paths": [
+        "home/.cache/huggingface"
+      ]
+    },
+    {
+      "name": "Android Studio and SDK",
+      "installed": [
+        "android studio"
+      ],
+      "paths": [
+        "local/Android",
+        "home/.android"
+      ]
+    },
+    {
+      "name": "Gradle",
+      "installed": [],
+      "paths": [
+        "home/.gradle"
+      ]
+    },
+    {
+      "name": "Maven",
+      "installed": [],
+      "paths": [
+        "home/.m2"
+      ]
+    },
+    {
+      "name": "npm",
+      "installed": [],
+      "paths": [
+        "local/npm-cache",
+        "roaming/npm-cache",
+        "roaming/npm"
+      ]
+    },
+    {
+      "name": "pnpm",
+      "installed": [],
+      "paths": [
+        "local/pnpm",
+        "local/pnpm-cache"
+      ]
+    },
+    {
+      "name": "Yarn",
+      "installed": [],
+      "paths": [
+        "local/Yarn"
+      ]
+    },
+    {
+      "name": "pip",
+      "installed": [],
+      "paths": [
+        "local/pip"
+      ]
+    },
+    {
+      "name": "uv",
+      "installed": [],
+      "paths": [
+        "local/uv",
+        "roaming/uv"
+      ]
+    },
+    {
+      "name": "Rust",
+      "installed": [],
+      "paths": [
+        "home/.cargo",
+        "home/.rustup"
+      ]
+    },
+    {
+      "name": "NuGet",
+      "installed": [],
+      "paths": [
+        "home/.nuget"
+      ]
+    },
+    {
+      "name": "Go",
+      "installed": [
+        "go programming language"
+      ],
+      "paths": [
+        "home/go/pkg",
+        "local/go-build"
+      ]
+    },
+    {
+      "name": "Playwright browsers",
+      "installed": [],
+      "paths": [
+        "local/ms-playwright"
+      ]
+    },
+    {
+      "name": "NVIDIA drivers and tools",
+      "installed": [],
+      "paths": [
+        "local/NVIDIA",
+        "local/NVIDIA Corporation",
+        "programdata/NVIDIA Corporation",
+        "programdata/NVIDIA"
+      ]
+    },
+    {
+      "name": "OneDrive",
+      "installed": [
+        "microsoft onedrive"
+      ],
+      "paths": [
+        "local/Microsoft/OneDrive"
+      ]
+    },
+    {
+      "name": "WSL",
+      "installed": [
+        "windows subsystem for linux"
+      ],
+      "paths": [
+        "local/wsl"
+      ]
+    },
+    {
+      "name": "iTunes and Apple backups",
+      "installed": [
+        "itunes"
+      ],
+      "paths": [
+        "roaming/Apple Computer",
+        "home/Apple/MobileSync"
+      ]
+    },
+    {
+      "name": "Windows",
+      "installed": [],
+      "paths": [
+        "local/Microsoft/Windows",
+        "local/Microsoft/WindowsApps",
+        "programdata/Microsoft/Windows",
+        "programdata/Microsoft/Windows Defender",
+        "programdata/Package Cache",
+        "drive/Windows",
+        "drive/Windows.old",
+        "drive/pagefile.sys",
+        "drive/swapfile.sys",
+        "drive/hiberfil.sys",
+        "drive/System Volume Information",
+        "drive/Recovery"
+      ]
+    },
+    {
+      "name": "Recycle Bin",
+      "installed": [],
+      "paths": [
+        "drive/$Recycle.Bin"
+      ]
+    },
+    {
+      "name": "Temporary files",
+      "installed": [],
+      "paths": [
+        "local/Temp"
+      ]
+    },
+    {
+      "name": ".NET",
+      "installed": [],
+      "paths": [
+        "drive/Program Files/dotnet",
+        "drive/Program Files (x86)/dotnet",
+        "home/.dotnet"
+      ]
+    },
+    {
+      "name": "Windows development kits",
+      "installed": [],
+      "paths": [
+        "drive/Program Files (x86)/Windows Kits",
+        "drive/Program Files (x86)/Microsoft SDKs",
+        "drive/Program Files/Microsoft SDKs"
+      ]
+    },
+    {
+      "name": "Visual Studio",
+      "installed": [
+        "visual studio community 2026",
+        "visual studio community 2022",
+        "visual studio professional 2022",
+        "visual studio enterprise 2022",
+        "visual studio build tools 2022"
+      ],
+      "paths": [
+        "drive/Program Files/Microsoft Visual Studio",
+        "drive/Program Files (x86)/Microsoft Visual Studio",
+        "local/Microsoft/VisualStudio"
+      ]
+    },
+    {
+      "name": "CUDA",
+      "installed": [
+        "nvidia cuda toolkit"
+      ],
+      "paths": [
+        "drive/Program Files/NVIDIA GPU Computing Toolkit"
+      ]
+    },
+    {
+      "name": "Graphics shader cache",
+      "installed": [],
+      "paths": [
+        "local/D3DSCache"
+      ]
+    },
+    {
+      "name": "Electron downloads",
+      "installed": [],
+      "paths": [
+        "local/electron",
+        "local/electron-builder"
+      ]
+    }
+  ]
+}

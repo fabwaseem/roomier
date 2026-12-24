@@ -1,0 +1,48 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Roomier",
+  "version": "0.1.0",
+  "identifier": "app.roomier.desktop",
+  "build": {
+    "beforeDevCommand": "pnpm dev",
+    "devUrl": "http://localhost:1440",
+    "beforeBuildCommand": "pnpm build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "label": "main",
+        "title": "Roomier",
+        "width": 1320,
+        "height": 840,
+        "minWidth": 940,
+        "minHeight": 620,
+        "decorations": false,
+        "shadow": true,
+        "visible": false,
+        "backgroundColor": "#EEEEE4"
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src ipc: http://ipc.localhost; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'",
+      "devCsp": "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' ws://localhost:1440 ipc: http://ipc.localhost"
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["nsis"],
+    "icon": ["icons/32x32.png", "icons/128x128.png", "icons/128x128@2x.png", "icons/icon.icns", "icons/icon.ico"],
+    "category": "Utility",
+    "shortDescription": "A map of your disk, and careful cleanup",
+    "publisher": "Waseem Anjum",
+    "homepage": "https://fabwaseem.com/",
+    "copyright": "Copyright © 2026 Waseem Anjum",
+    "license": "AGPL-3.0-only",
+    "licenseFile": "../LICENSE",
+    "resources": { "THIRD-PARTY-NOTICES.txt": "THIRD-PARTY-NOTICES.txt" },
+    "windows": {
+      "nsis": { "installMode": "currentUser", "installerHooks": "./installer.nsh" }
+    }
+  }
+}

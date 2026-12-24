@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img">
+  <title>Roomier</title>
+  <rect x="64" y="64" width="896" height="896" rx="150" fill="#FBFCFA"/>
+  <rect x="64" y="64" width="896" height="896" rx="150" fill="none" stroke="#8F6239" stroke-width="36"/>
+  <path d="M190 190h360v380H190z" fill="#9AC6DF"/>
+  <path d="M590 190h244v220H590z" fill="#A8D09A"/>
+  <path d="M590 450h244v120H590z" fill="#F1E29B"/>
+  <path d="M190 610h200v224H190z" fill="#E2BA88"/>
+  <path d="M430 610h404v224H430z" fill="#FBFCFA" stroke="#A8185F" stroke-width="44" stroke-linejoin="round"/>
+  <g fill="none" stroke="#17262E" stroke-width="26" stroke-linecap="round">
+    <path d="M250 440c0-90 60-150 130-140s110 70 100 140-70 90-130 80-100-30-100-80z"/>
+    <path d="M320 425c0-40 25-65 58-60s45 30 42 60-30 42-55 38-45-14-45-38z"/>
+  </g>
+</svg>

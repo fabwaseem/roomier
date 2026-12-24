@@ -1,0 +1,41 @@
+# Built or downloaded
+node_modules/
+dist/
+target/
+/release/
+src-tauri/gen/schemas/
+
+# Tests and their folders
+.fixtures/
+test-results/
+playwright-report/
+
+# Settings and notes of one computer
+.cargo/
+.internal/
+.claude/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+
+# Working papers and pictures, not part of the documentation
+/DESIGN.md
+/docs/FEATURES.md
+/docs/PERFORMANCE.md
+/docs/REVIEW.md
+/docs/SECURITY.md
+/docs/VALUE.md
+/docs/screenshots/light/
+/docs/screenshots/dark/
+
+# Never commit these
+.env*
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.key
+*.pem
+*.pfx

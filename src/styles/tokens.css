@@ -1,0 +1,254 @@
+/* SPDX-License-Identifier: AGPL-3.0-only */
+/* Copyright (C) 2026 Waseem Anjum */
+
+@import "tailwindcss";
+
+@theme inline {
+  --color-*: initial;
+  --color-paper: var(--paper);
+  --color-margin: var(--margin);
+  --color-raised: var(--raised);
+  --color-line: var(--line);
+  --color-line-2: var(--line-2);
+  --color-ink: var(--ink);
+  --color-ink-2: var(--ink-2);
+  --color-contour: var(--contour);
+  --color-mark: var(--mark);
+  --color-mark-wash: var(--mark-wash);
+  --color-on-mark: var(--on-mark);
+  --color-hover: var(--hover);
+  --color-transparent: transparent;
+  --font-sans: "Overpass Variable", "Segoe UI", sans-serif;
+  --font-place: "Source Serif 4 Variable", Georgia, serif;
+  --text-xs: 12px;
+  --text-xs--line-height: 16px;
+  --text-sm: 13px;
+  --text-sm--line-height: 18px;
+  --text-base: 14px;
+  --text-base--line-height: 20px;
+  --text-lg: 16px;
+  --text-lg--line-height: 22px;
+  --text-xl: 21px;
+  --text-xl--line-height: 27px;
+  --radius-sm: 3px;
+  --radius-md: 6px;
+  --shadow-float: 0 1px 2px var(--shade), 0 8px 24px var(--shade);
+}
+
+:root {
+  color-scheme: light;
+  --paper: #fbfaf3;
+  --margin: #eeeee4;
+  --raised: #fffffb;
+  --line: #d0d0c1;
+  --line-2: #7f8274;
+  --ink: #17262e;
+  --ink-2: #4e5a5b;
+  --contour: #845830;
+  --mark: #a8185f;
+  --mark-wash: #f8e6ef;
+  --on-mark: #ffffff;
+  --hover: #e4e5d8;
+  --shade: rgb(23 38 46 / 0.16);
+  --t-video: #94b3dd;
+  --t-images: #bae0b4;
+  --t-audio: #e5caf9;
+  --t-documents: #feeba1;
+  --t-archives: #ca9972;
+  --t-code: #e3b2a6;
+  --t-programs: #a3a5a6;
+  --t-data: #88cecd;
+  --t-games: #b9be6d;
+  --t-other: #e6e6e3;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --paper: #1b1c13;
+  --margin: #24251a;
+  --raised: #2e2f22;
+  --line: #434432;
+  --line-2: #87866a;
+  --ink: #ebe6d2;
+  --ink-2: #b8b397;
+  --contour: #c99a5b;
+  --mark: #ff8ab8;
+  --mark-wash: #46252f;
+  --on-mark: #2b0a18;
+  --hover: #38392a;
+  --shade: rgb(0 0 0 / 0.45);
+  --t-video: #205483;
+  --t-images: #3b714b;
+  --t-audio: #432f5f;
+  --t-documents: #7a6216;
+  --t-archives: #4d2e00;
+  --t-code: #67342d;
+  --t-programs: #565c66;
+  --t-data: #154d4d;
+  --t-games: #515400;
+  --t-other: #2b2c27;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    overflow: hidden;
+  }
+  body {
+    background: var(--margin);
+    color: var(--ink);
+    font: 400 13px / 18px var(--font-sans);
+    user-select: none;
+    cursor: default;
+    -webkit-font-smoothing: antialiased;
+  }
+  :focus {
+    outline: none;
+  }
+  :focus-visible {
+    outline: 2px solid var(--mark);
+    outline-offset: 1px;
+  }
+  ::selection {
+    background: var(--mark);
+    color: var(--on-mark);
+  }
+  ::-webkit-scrollbar {
+    width: 12px;
+    height: 12px;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: var(--line);
+    border: 3px solid transparent;
+    background-clip: padding-box;
+    border-radius: 6px;
+    min-height: 32px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background-color: var(--line-2);
+  }
+  ::-webkit-scrollbar-corner {
+    background: transparent;
+  }
+}
+
+@utility figure {
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.01em;
+}
+@utility place {
+  font-family: var(--font-place);
+  font-style: italic;
+}
+@utility selectable {
+  user-select: text;
+  cursor: text;
+}
+
+/* Paths break between words first, and inside one only if they must. Outside
+   any layer, so that it wins over the utility of the same name. */
+.break-all {
+  word-break: normal;
+  overflow-wrap: anywhere;
+}
+
+/* Floating parts share one short entrance. */
+.float {
+  transition:
+    opacity 120ms ease-out,
+    transform 120ms ease-out;
+}
+.float[data-starting-style],
+.float[data-ending-style] {
+  opacity: 0;
+  transform: translateY(3px);
+}
+.veil {
+  background: var(--shade);
+  transition: opacity 120ms ease-out;
+}
+.veil[data-starting-style],
+.veil[data-ending-style] {
+  opacity: 0;
+}
+
+/* Hatching for folders still being surveyed. */
+.hatch {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    color-mix(in srgb, var(--contour) 28%, transparent) 0 1px,
+    transparent 1px 6px
+  );
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0s !important;
+    animation-duration: 0s !important;
+  }
+}
+@media (forced-colors: active) {
+  :focus-visible {
+    outline-color: Highlight;
+  }
+  /* Windows repaints every surface, so what a fill says needs its own colour
+     here, and what is selected needs an edge. */
+  .hatch,
+  .bg-contour,
+  .bg-mark,
+  [style*="--t-"] {
+    forced-color-adjust: none;
+  }
+  .bg-contour,
+  .bg-mark {
+    background: Highlight;
+  }
+  .bg-mark-wash {
+    outline: 2px solid Highlight;
+    outline-offset: -2px;
+  }
+  [data-pressed],
+  [aria-current="page"] {
+    forced-color-adjust: none;
+    background: Highlight !important;
+    color: HighlightText !important;
+  }
+}
+
+@layer components {
+  .menu {
+    min-width: max(var(--anchor-width, 0px), 180px);
+    max-height: min(420px, var(--available-height, 420px));
+    overflow-y: auto;
+    padding: 4px;
+    background: var(--raised);
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    box-shadow: var(--shadow-float);
+  }
+  .menu-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    min-height: 28px;
+    padding: 0 8px;
+    border-radius: 3px;
+    white-space: nowrap;
+    outline: none;
+  }
+  .menu-item[data-highlighted] {
+    background: var(--hover);
+  }
+  .menu-item[data-disabled] {
+    opacity: 0.45;
+  }
+  .menu-line {
+    height: 1px;
+    margin: 4px 0;
+    background: var(--line);
+  }
+}

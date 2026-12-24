@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.png binary
+*.ico binary
+*.icns binary
+*.raw binary
+src/lib/bindings.ts linguist-generated=true
+pnpm-lock.yaml linguist-generated=true
+src-tauri/Cargo.lock linguist-generated=true
+src-tauri/THIRD-PARTY-NOTICES.txt linguist-generated=true

@@ -1,0 +1,94 @@
+[package]
+name = "roomier"
+version = "0.1.0"
+description = "Disk space map and careful cleanup"
+authors = ["Waseem Anjum"]
+homepage = "https://fabwaseem.com/"
+repository = "https://github.com/fabwaseem/roomier"
+publish = false
+license = "AGPL-3.0-only"
+edition = "2024"
+rust-version = "1.95"
+
+[lib]
+name = "roomier_lib"
+crate-type = ["rlib"]
+
+[[bin]]
+name = "roomier"
+path = "src/main.rs"
+
+[build-dependencies]
+tauri-build = { version = "=2.8.1", features = [] }
+
+[dependencies]
+tauri = { version = "=2.13.1", features = [] }
+tauri-plugin-dialog = "~2.9"
+tauri-plugin-single-instance = "~2.5"
+tauri-plugin-window-state = "~2.5"
+tauri-plugin-updater = "~2.14"
+specta = { version = "=2.0.0-rc.29", features = ["derive", "function"] }
+specta-typescript = "0.0.16"
+tauri-specta = { version = "=2.0.0-rc.30", features = ["derive", "typescript"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "2"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+rusqlite = { version = "0.44", features = ["bundled"] }
+blake3 = "1.8"
+rayon = "1.12"
+parking_lot = "0.13"
+url = "2"
+
+[target.'cfg(windows)'.dependencies]
+windows = { version = "0.101", features = [
+  "Wdk_Storage_FileSystem",
+  "Win32_Foundation",
+  "Win32_Graphics_Gdi",
+  "Win32_Security",
+  "Win32_Security_Authorization",
+  "Win32_Storage_CloudFilters",
+  "Win32_Storage_FileSystem",
+  "Win32_System_Com",
+  "Win32_System_IO",
+  "Win32_System_Ioctl",
+  "Win32_System_LibraryLoader",
+  "Win32_System_Pipes",
+  "Win32_System_Ole",
+  "Win32_System_Registry",
+  "Win32_System_TaskScheduler",
+  "Win32_System_Threading",
+  "Win32_System_Variant",
+  "Win32_UI_Shell",
+  "Win32_UI_Shell_Common",
+  "Win32_UI_WindowsAndMessaging",
+  "Win32_UI_Controls",
+] }
+windows-core = "0.101"
+
+[target.'cfg(unix)'.dependencies]
+dirs = "7"
+libc = "0.2"
+rustix = { version = "1.1", features = ["fs", "process"] }
+tauri-plugin-opener = "~2.7"
+
+[target.'cfg(target_os = "macos")'.dependencies]
+objc2 = "0.6"
+objc2-foundation = { version = "0.3", features = ["NSError", "NSFileManager", "NSString", "NSURL"] }
+
+[dev-dependencies]
+tempfile = "3"
+
+[profile.dev]
+debug = "line-tables-only"
+
+[profile.dev.package."*"]
+debug = false
+opt-level = 1
+
+[profile.release]
+lto = "thin"
+codegen-units = 4
+strip = true
+panic = "unwind"

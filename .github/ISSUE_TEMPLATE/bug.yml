@@ -1,0 +1,43 @@
+name: Something does not work
+description: Report a fault in Roomier.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Pictures and paths can show private folder names. Please cover them, or use the sample survey.
+        If files were lost, or something was removed that should have been blocked, say so in the first line.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to make it happen again
+      placeholder: |
+        1. Open the sample survey
+        2. …
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Roomier version
+      description: In Settings, under About.
+    validations:
+      required: true
+  - type: input
+    id: system-version
+    attributes:
+      label: System version
+      placeholder: Windows 11 25H2
+    validations:
+      required: true
+  - type: textarea
+    id: more
+    attributes:
+      label: Anything else
+      description: The kind of drive (NTFS, network), pictures, messages.

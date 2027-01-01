@@ -173,8 +173,8 @@ importers:
         specifier: ^5.3.1
         version: 5.3.1
       '@fontsource-variable/source-serif-4':
-        specifier: ^5.3.2
-        version: 5.3.2
+        specifier: ^6.0.2
+        version: 6.0.2
       '@phosphor-icons/react':
         specifier: ^2.1.10
         version: 2.1.10(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -358,8 +358,8 @@ packages:
   '@fontsource-variable/overpass@5.3.1':
     resolution: {integrity: sha512-U3b+g98S8J5mNzrl/NhHfZSQTUiExVGJX1Qb8RGjVGWwbEHk0/YwOLioZiXCmBP1qGRqtY4l09lUye4LHPv6nw==}
 
-  '@fontsource-variable/source-serif-4@5.3.2':
-    resolution: {integrity: sha512-Ln8jJcT7PsLnzDs2t3VdebJxi6VLGaRdHSpeuKq5rAj3i4hBLloJtC66t087eMi3SolETmmXKEh8XsmdmLopAg==}
+  '@fontsource-variable/source-serif-4@6.0.2':
+    resolution: {integrity: sha512-5sg7AUyv+h+nOM1vFmr1v/lq0Ud/8oAImPRlL1qVR3TclKjmrzzVEszwJE5h8dxaBdupsZ21+2ZoQLvtdOvbnA==}
 
   '@jridgewell/gen-mapping@0.3.13':
     resolution: {integrity: sha512-2kkt/7niJ6MgEPxF0bYdQ6etZaA+fQvDcLKckhy1yIQOzaoKjBBjSj63/aLVjYE3qhRt5dvM+uUyfCg6UKCBbA==}
@@ -1321,7 +1321,7 @@ snapshots:
 
   '@fontsource-variable/overpass@5.3.1': {}
 
-  '@fontsource-variable/source-serif-4@5.3.2': {}
+  '@fontsource-variable/source-serif-4@6.0.2': {}
 
   '@jridgewell/gen-mapping@0.3.13':
     dependencies:
